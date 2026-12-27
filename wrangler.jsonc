@@ -1,0 +1,8 @@
+{
+  "name": "statdict",
+  "compatibility_date": "2026-02-01",
+  // Thư mục VitePress build ra (tính từ thư mục gốc dự án)
+  "assets": {
+    "directory": "./site/.vitepress/dist"
+  }
+}
