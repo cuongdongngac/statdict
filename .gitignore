@@ -1,0 +1,12 @@
+node_modules/
+site/.vitepress/dist/
+site/.vitepress/cache/
+**/cache/
+.npm-cache/
+_work/
+.env
+.env.local
+*.pdf
+*.docx
+output_*/
+error.txt

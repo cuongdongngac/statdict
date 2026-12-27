@@ -1,0 +1,26 @@
+{
+  "name": "bilingual-dict-template",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reusable VitePress bilingual specialist dictionary template (Docling MD -> JSONL -> LLM -> PWA)",
+  "scripts": {
+    "setup": "npm --prefix _tools install && npm --prefix site install",
+    "sync": "node _tools/sync-config.mjs",
+    "parse": "node _tools/parse-docling-md.mjs",
+    "parse:inspect": "node _tools/parse-docling-md.mjs --inspect",
+    "translate": "node _tools/translate-llm.mjs",
+    "translate:dry": "node _tools/translate-llm.mjs --dry-run",
+    "batch:status": "node _tools/batch-helper.mjs status",
+    "batch:glossary": "node _tools/batch-helper.mjs glossary",
+    "batch:export": "node _tools/batch-helper.mjs export",
+    "batch:import": "node _tools/batch-helper.mjs import",
+    "build-dict": "node _tools/build-dict.mjs",
+    "gen-audio": "node _tools/gen-audio.mjs",
+    "check": "node _tools/check-dict.mjs",
+    "export-xml": "node _tools/export-lexonomy-xml.mjs",
+    "icons": "node _tools/make-icons.mjs",
+    "dev": "npm --prefix site run dev",
+    "build": "npm --prefix site run build",
+    "preview": "npm --prefix site run preview"
+  }
+}

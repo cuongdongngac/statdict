@@ -1,0 +1,19 @@
+{
+  "name": "bilingual-dict-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vitepress dev",
+    "build": "vitepress build",
+    "postbuild": "node scripts/stamp-sw.mjs",
+    "preview": "vitepress preview",
+    "sync": "node ../_tools/sync-config.mjs",
+    "build-dict": "node ../_tools/build-dict.mjs",
+    "check": "node ../_tools/check-dict.mjs"
+  },
+  "dependencies": {
+    "vitepress": "^1.6.4",
+    "vue": "^3.5.13"
+  }
+}

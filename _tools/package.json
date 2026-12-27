@@ -1,0 +1,14 @@
+{
+  "name": "bilingual-dict-tools",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Docling MD -> JSONL -> LLM -> VitePress dictionary pipeline tools",
+  "dependencies": {
+    "katex": "^0.16.22"
+  },
+  "optionalDependencies": {
+    "@andresaya/edge-tts": "^1.9.2",
+    "@napi-rs/canvas": "^0.1.77"
+  }
+}

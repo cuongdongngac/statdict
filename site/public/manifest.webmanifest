@@ -1,0 +1,33 @@
+{
+  "name": "Từ điển Thống kê Cambridge (ấn bản 4)",
+  "short_name": "TK Cambridge",
+  "description": "Tra cứu thuật ngữ thống kê học song ngữ Anh–Việt (The Cambridge Dictionary of Statistics, 4th ed.), hoạt động ngoại tuyến.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0d7a5f",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

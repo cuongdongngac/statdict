@@ -1,0 +1,59 @@
+{
+  "slug": "camstat",
+  "domain": "Statistics",
+  "domainVi": "Thống kê học",
+  "sourceLang": "en",
+  "sourceLangLabel": "EN",
+  "sourceLangNameVi": "tiếng Anh",
+  "sourceLangNameEn": "English",
+  "sourceAlphabet": "auto",
+  "targetLang": "vi",
+  "targetLangLabel": "VI",
+  "targetAlphabet": "auto",
+  "letterBandMode": "auto",
+  "titleVi": "Từ điển Thống kê Cambridge (ấn bản 4)",
+  "titleSrc": "The Cambridge Dictionary of Statistics (4th ed.)",
+  "shortTitleVi": "Từ điển Thống kê Cambridge",
+  "shortTitleSrc": "Cambridge Dictionary of Statistics",
+  "pwaShortName": "TK Cambridge",
+  "descriptionVi": "Tra cứu thuật ngữ thống kê học song ngữ Anh–Việt (The Cambridge Dictionary of Statistics, 4th ed.), hoạt động ngoại tuyến.",
+  "descriptionSrc": "Bilingual English–Vietnamese Cambridge Dictionary of Statistics (4th ed.), works offline.",
+  "iconBadge": "CS",
+  "brandColor": "#0d7a5f",
+  "brandColorDark": "#09614b",
+  "brandColorDeep": "#064938",
+  "brandColorSoft": "#e3f5ef",
+  "softBg": "#f0faf6",
+  "source": {
+    "markdownFile": "source/stata.xml",
+    "imagesDir": "source/images",
+    "entryMode": "xml",
+    "headingLevels": [2, 3],
+    "stripPageHeaders": true,
+    "mergeHyphenatedLines": true,
+    "ignoreLinePatterns": [],
+    "seeKeywords": []
+  },
+  "translation": {
+    "provider": "openai-compatible",
+    "model": "gpt-4.1-mini",
+    "batchSize": 10,
+    "concurrency": 3,
+    "temperature": 0.2,
+    "styleNote": "Dịch chuẩn thuật ngữ học thuật thống kê học tiếng Việt; văn phong từ điển súc tích, chính xác, tự nhiên. Giữ nguyên toàn bộ công thức LaTeX ($...$, $$...$$), bảng Markdown và đường dẫn ảnh."
+  },
+  "samples": {
+    "searchPhVi": "Gõ tiếng Việt không dấu, vd: phuong sai, hoi quy…",
+    "searchPhSrc": "Type headword, e.g. autocorrelation, regression…",
+    "exampleSrcTitle": "Absolute deviation",
+    "exampleViTitle": "Độ lệch tuyệt đối",
+    "exampleSrcHtml": "<p><strong>Absolute deviation</strong>: Synonym for <em>average deviation</em>.</p>",
+    "exampleViHtml": "<p><strong>Độ lệch tuyệt đối</strong> (Absolute deviation). Đồng nghĩa với <em>độ lệch trung bình</em> (<em>average deviation</em>).</p>"
+  },
+  "checks": {
+    "minEntries": 3300,
+    "minKatexEntries": 500,
+    "requireImages": true,
+    "allowUntranslated": false
+  }
+}

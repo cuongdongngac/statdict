@@ -1,0 +1,10 @@
+{
+  "domain": "Economics",
+  "notes": "Bảng thuật ngữ chuẩn dùng để giữ nhất quán khi LLM dịch theo lô. Bổ sung 30-100 thuật ngữ cốt lõi của sách trước khi dịch hàng loạt.",
+  "terms": [
+    { "en": "consumer price index", "vi": "chỉ số giá tiêu dùng", "note": "Viết tắt CPI" },
+    { "en": "elasticity of demand", "vi": "độ co giãn của cầu", "note": "" },
+    { "en": "inflation", "vi": "lạm phát", "note": "" },
+    { "en": "real wage", "vi": "tiền lương thực tế", "note": "Phân biệt với nominal wage (tiền lương danh nghĩa)" }
+  ]
+}
